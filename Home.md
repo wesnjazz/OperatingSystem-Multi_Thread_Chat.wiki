@@ -1,1 +1,2 @@
 Welcome to the CS377_chatsystem wiki!
+![](https://y0hqhq.dm.files.1drv.com/y4mH8tLfLyOyVN6mogcqW-6SmuVTfMx2gZHQqf98ACM28mTxS0cXCQkDtHZwYowMd9M0z82ltKsv6xNEeGAgcnGniRWYJHWH86XV1IvZm0KVMCO8tUUATTsQrgHKMFJxgRW9ho8nl_q8wlTlHwF4chx3ki-whXhUcsvMPHwqaCN9oUXoce6hUdH4dHHoWascU2UU_hUfPaSxkT0t02j0AtjQg?width=4032&height=3024&cropmode=none)
